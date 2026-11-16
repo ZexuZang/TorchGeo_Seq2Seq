@@ -20,21 +20,7 @@ The unit tests cover not only tensor shapes but also key algorithmic behaviors:
 
 ## 2. Development Roadmap
 
-### Phase 1: Prepare a Reviewable Project
-
-**Goal:** Prepare the implementation for the upcoming meeting.
-
-**Main Tasks:**
-
-- [ ] Fix remaining issues in `seq2seq.py`.
-- [ ] Run and verify all unit tests locally.
-- [ ] Organize the project into a reproducible Python repository.
-- [ ] Complete the `README.md` documentation.
-- [ ] Push the project to GitHub.
-- [ ] Prepare a live demonstration of at least one model.
-- [ ] Explain input/output formats and differences between the four architectures.
-
-### Phase 2: Improve Model Design and Testing
+### Phase 1: Improve Model Design and Testing
 
 **Goal:** Develop a reliable candidate contribution to TorchGeo.
 
@@ -49,7 +35,7 @@ The unit tests cover not only tensor shapes but also key algorithmic behaviors:
 - [ ] Support different input and prediction feature dimensions.
 - [ ] Expand unit tests and verify code coverage.
 
-### Phase 3: Real-World Experiments and TorchGeo Integration
+### Phase 2: Real-World Experiments and TorchGeo Integration
 
 **Goal:** Transform the prototype into a merge-ready TorchGeo contribution.
 
