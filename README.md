@@ -44,13 +44,8 @@ Evaluated five neural network architectures (RNN, GRU, LSTM, Transformer, and Te
 - Training epochs: 20
 - Evaluation metrics: MAE and RMSE
 
-
-
-<<<<<<< HEAD
 ### Phase 2: Real-World Experiments and TorchGeo Integration
-=======
 ## 2. Experimental Results
->>>>>>> 824b92a (Add TempCNN and AirQuality forecasting experiments)
 
 We evaluated five neural network architectures (RNN, GRU, LSTM, Transformer, and TempCNN) against a Persistence Baseline on the TorchGeo AirQuality dataset.
 
