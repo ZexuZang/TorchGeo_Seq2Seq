@@ -19,7 +19,6 @@ The unit tests cover not only tensor shapes but also key algorithmic behaviors:
 - Backward compatibility of the default LSTM API.
 
 ### Phase 1: Improve Model Design and Testing
-=======
 ### 1.3 TempCNN Implementation
 
 Implemented a configurable Temporal Convolutional Neural Network (TempCNN) for time-series forecasting.
@@ -33,7 +32,6 @@ Implemented a configurable Temporal Convolutional Neural Network (TempCNN) for t
 ### 1.4 Real-World Forecasting Experiments
 
 Evaluated five neural network architectures (RNN, GRU, LSTM, Transformer, and TempCNN) on the TorchGeo AirQuality dataset.
->>>>>>> 824b92a (Add TempCNN and AirQuality forecasting experiments)
 
 **Experimental Setup:**
 - Dataset: TorchGeo AirQuality
