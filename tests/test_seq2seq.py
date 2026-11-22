@@ -69,6 +69,7 @@ def test_backward(network_type: str) -> None:
     assert len(gradients) > 0
     assert all(torch.isfinite(g).all() for g in gradients)
 
+# test teacher forcing
 @pytest.mark.parametrize(
     "network_type",
     ["rnn", "gru", "lstm"],

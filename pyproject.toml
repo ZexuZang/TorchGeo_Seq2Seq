@@ -1,0 +1,20 @@
+[project]
+name = "torchgeo-seq2seq-prototype"
+version = "0.1.0"
+description = "Seq2Seq time-series forecasting with RNN, GRU, LSTM, and Transformer"
+requires-python = ">=3.11,<3.14"
+
+dependencies = [
+    "torch",
+    "torchgeo",
+    "numpy",
+    "pandas",
+    "matplotlib",
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "pytest-cov",
+    "ruff",
+]

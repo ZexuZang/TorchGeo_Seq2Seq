@@ -256,7 +256,6 @@ class Decoder(nn.Module):
             positions
         ).unsqueeze(0)
 
-        # 3. Causal mask
         causal_mask = torch.triu(
             torch.ones(
                 sequence_length,
