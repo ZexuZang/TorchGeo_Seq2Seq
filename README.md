@@ -100,6 +100,62 @@ The following figure compares the prediction errors of all six methods.
 5. **Contribution Strategy**
    - Should we continue the existing Seq2Seq Pull Request or create a new PR?
 
+## 4. Pull Requests and Weekly Progress
+Complete the integration of Seq2Seq and TempCNN into TorchGeo and submitted two separate Pull Requests to the official repository.
+### 4.1 PR #4329: TempCNN for Time-Series Forecasting
+**PR:** [Add TempCNN model for time series forecasting](https://github.com/torchgeo/torchgeo/pull/4329)
+
+Implemented and integrated a Temporal Convolutional Neural Network (TempCNN) into TorchGeo.
+
+**Main Contributions:**
+
+- Implemented a configurable TempCNN architecture using 1D convolutional layers, ReLU activation, adaptive average pooling, and a fully connected prediction layer.
+- Supported variable-length input sequences and fixed-horizon forecasting.
+- Added parameter and input validation to improve model robustness.
+- Integrated TempCNN into the public `torchgeo.models` interface.
+- Added unit tests and Sphinx API documentation following TorchGeo conventions.
+
+**Testing and Validation:**
+
+- 4 unit tests passed.
+- Achieved **100% statement and branch coverage**.
+- Passed Ruff linting and formatting checks.
+- Passed ty static type checking.
+- Successfully built the Sphinx API documentation locally.
+
+**Status:** PR #4329 has been submitted to the official TorchGeo repository and is awaiting review.
+
+### 4.2 PR #4330: Seq2Seq with Transformer Support
+
+**PR:** [Seq2Seq model supports RNN, GRU, LSTM and Transformer](https://github.com/torchgeo/torchgeo/pull/4330)
+
+Extended the existing Seq2Seq implementation originally contributed by @keves1 in [PR #3253](https://github.com/torchgeo/torchgeo/pull/3253).
+
+**Main Contributions:**
+
+- Preserved the original RNN, GRU, and LSTM Encoder–Decoder implementations.
+- Extended the unified architecture to support Transformer-based encoding and decoding.
+- Implemented positional embeddings and causal attention masks.
+- Integrated Transformer training with shifted target sequences and autoregressive inference.
+- Improved tests for Teacher Forcing, causal masking, inference independence, and backward compatibility.
+- Added API documentation and integrated the model into TorchGeo.
+
+**Testing and Validation:**
+
+- 35 unit tests passed in local validation.
+- Achieved **100% statement and branch coverage**.
+- Passed local linting and type checks.
+- Official GitHub CI passed the core style and type checks, with the Read the Docs build requiring further investigation.
+
+**Collaboration and Attribution:**
+
+The PR preserves two commits from two contributors:
+
+- **@keves1:** Original Seq2Seq implementation supporting RNN, GRU, and LSTM.
+- **@ZexuZang:** Transformer extension and related improvements.
+
+**Status:** PR #4330 has been submitted to the official TorchGeo repository and is awaiting maintainer review.
+
 
 ## Key Features
 
